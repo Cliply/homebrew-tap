@@ -3,8 +3,11 @@
 Install [Cliply](https://cliply.space) on macOS (Apple Silicon) via Homebrew:
 
 ```bash
+brew tap cliply/tap
 brew install --cask cliply/tap/cliply
 ```
+
+> If Homebrew 5+ prompts about trusting a third-party tap, run `brew trust cliply/tap` once before installing.
 
 To upgrade later:
 

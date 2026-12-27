@@ -1,8 +1,8 @@
 cask "cliply" do
   arch arm: "arm64"
 
-  version "0.4.1"
-  sha256 "3f5a8bc2285d3ed3c00b1d3d6c07fd342d6787e6ec78dade8b805f25c0418e9a"
+  version "0.5.0"
+  sha256 "1aa6cdad47d7e29408d83819c8dc31a940d24992e246a85f61c1613d305c5117"
 
   url "https://github.com/Cliply/Cliply/releases/download/v#{version}/Cliply-#{version}-#{arch}.dmg",
       verified: "github.com/Cliply/Cliply/"
@@ -15,6 +15,7 @@ cask "cliply" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
 
@@ -30,9 +31,4 @@ cask "cliply" do
     "~/Library/Saved Application State/com.cliply.desktop.savedState",
   ]
 
-  caveats <<~EOS
-    Cliply is not signed with an Apple Developer certificate yet.
-    If macOS blocks the first launch with a Gatekeeper warning, clear the quarantine attribute once:
-      xattr -rd com.apple.quarantine /Applications/Cliply.app
-  EOS
 end

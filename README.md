@@ -15,7 +15,4 @@ To upgrade later:
 brew upgrade --cask cliply/tap/cliply
 ```
 
-> Note: Cliply is currently unsigned. If macOS Gatekeeper blocks the first launch, run:
-> ```bash
-> xattr -rd com.apple.quarantine /Applications/Cliply.app
-> ```
+Starting with `v0.5.0`, Cliply for macOS is signed and notarized by Apple and updates itself automatically.
